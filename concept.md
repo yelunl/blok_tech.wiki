@@ -1,13 +1,12 @@
 # Concept
 
-Write about your ideas and concepts you have come up with for the matching application.
+Ik heb diverse ideeën gebrainstormd om uiteindelijk tot een concept te komen:
+<img src="./images/brainstorm.jpg" width="375px" alt="brainstorm">
 
-- Did you look at other matching applications for ideas?
-- What features do other matching applications have?
+Hieruit heb ik gekozen: 
+**Aartsvijand matchen**
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/library/benchmark-creation
-* https://cmdmethods.nl/cards/library/best-good-and-bad-practices
-* https://cmdmethods.nl/cards/library/competitive-analysis
-* https://cmdmethods.nl/cards/stepping-stones/concept
-* https://cmdmethods.nl/cards/workshop/ideation
+In plaats van mensen te matchen op basis van overeenkomsten of leuke en interessante karaktereigenschappen, worden ze gematcht op precies het tegenovergestelde. 
+
+**In het kort:**
+Het idee is een matching applicatie op mobiel dat jou helpt om de perfecte aartsvijand te vinden. Gebruikers maken een account aan en geven hun voorkeuren. Daarnaast vertellen ze ook wat over zichzelf en hun slechte eigenschappen en waarom zij de perfecte vijand zijn. Aan de hand van deze eigenschappen worden mensen aan elkaar gematcht.
