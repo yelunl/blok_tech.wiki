@@ -36,7 +36,8 @@ De geolocatie haalt alleen de coordinaten op van iemands locatie. Dit is voor me
     } catch (err) {
         console.log(err);
     }
-}```
+}
+```
 
 Ik gebruik fetch om de call te maken. Om de call te maken heeft de api mijn API key, longitude en latitude nodig. Wanneer het is gelukt kan ik met de response de plaatsnaam eruit halen.
 
