@@ -21,13 +21,17 @@ Om versie van mijn project te beheren gebruik ik Git en GitHub. Om verbinding te
 Ik gebruik Git via de terminal
 
 Meest gebruikte code voor git in de terminal zijn:
+
 `1. git add . `
+
 Hiermee push ik alle bestanden die zijn aangepast naar de staging area
 
 `2. git commit -m "beschrijving commit"`
+
 Alle bestanden in de staging area worden worden opgeslagen in de git repository met een korte beschrijving
 
 `3. git push origin main `
+
 De git repository word gepusht naar GitHub.
 
 Omdat ik maar 1 feature van de gehele applicatie werk gebruik ik maar 1 branch en dat is de main branch. Hier push ik al mijn werkt naartoe. 
