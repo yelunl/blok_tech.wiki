@@ -1,3 +1,9 @@
 # Resources
 
-This page can be used to cite the sources you used when writing this wiki.
+* https://locationiq.com
+* https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
+* https://eslint.org
+* https://www.mongodb.com/docs/guides/crud/read/
+* https://uxarchive.com
+
+
