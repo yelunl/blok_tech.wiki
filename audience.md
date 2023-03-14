@@ -14,4 +14,4 @@ Methods that can be used for research:
 
 De gebruikers van de app zijn mensen die opzoek zijn naar vrienden en gematcht worden op basis van slechte eigenschappen. 
 
-Het zijn mensen die het matchen niet al te serieus willen nemen en er eerlijke en grappige vriendschappen uit willen halen doormiddel van slechte eigenschappen. 
+Het zijn mensen die het matchen niet al te serieus willen nemen en er eerlijke en grappige vriendschappen uit willen halen doormiddel van hun slechte eigenschappen. 

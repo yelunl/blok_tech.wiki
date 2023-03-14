@@ -6,8 +6,6 @@
 * [Design & Styling](https://github.com/yelunl/blok_tech/wiki/design)
 * [Interface](https://github.com/yelunl/blok_tech/wiki/interface)
 
-https://github.com/yelunl/blok_tech/wiki/concept
-
 ## Configuration
 * [Version Control](https://github.com/yelunl/blok_tech/wiki/git)
 * [Local Dev Environment](https://github.com/yelunl/blok_tech/wiki/local)
@@ -25,6 +23,4 @@ https://github.com/yelunl/blok_tech/wiki/concept
 * [Client-side Component](https://github.com/yelunl/blok_tech/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/yelunl/blok_tech/wiki/feedback)
-* [Process](https://github.com/yelunl/blok_tech/wiki/process)
 * [Resources](https://github.com/yelunl/blok_tech/wiki/resources)
