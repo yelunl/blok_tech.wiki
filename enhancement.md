@@ -12,6 +12,7 @@ Een aantal punten waar ik op wil letten na het onderzoek doen bij andere website
 * Maak afbeeldingen niet te groot. Meeste websites hadden enorm grote afbeeldingen wanneer je de CSS uitzet. Door het van te voren de juiste formaat te geven, ben ik minder afhankelijk van CSS.
 
 **Mijn component is: Slider**
+
 Ik heb opgezocht hoe ik ervoor kan zorgen dat mijn slider het zoveel mogelijk nog doet wanneer de gebruiker javascript en CSS uit zet in de browser. Ik heb gezocht naar manieren om een slider te maken waarbij het niet alleen maar afhankelijk is van javascript. Ik heb een simpele slider dat voor een grote deel uit CSS bestaat. Wanneer ik de Javascript uitzet dan kan de slider nog makkelijk gebruikt worden. 
 
 Wanneer ik de CSS in de browser uitzet, dan komen alle afbeeldingen onder elkaar te staan. 
