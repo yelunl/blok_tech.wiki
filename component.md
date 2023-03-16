@@ -25,5 +25,14 @@ wanneer ik ook de CSS uitzet, komen afbeeldingen in de slider onderelkaar terech
 
 <img src="./images/slider_no_css.png" width="375px" alt="slider zonder javascript">
 
+## locatie api's
+Ik gebruik 2 locatie api's, de een om coordinaten op te halen in de client-side. De ander om de coordinaten om te zetten naar een stad/plaatsnaam in de server. Wanneer beide api's werken, word de plaatsnaam in de locatie input field weergegeven. Dit scheelt voor de gebruiker tijd, want dan hoeft die de plaatsnaam niet zelf in te vullen. 
+
+<img src="./images/with_api.png" width="375px" alt="met api">
+
+Wanneer javascript uitstaat in de browser, dan zal ook de web api in de client-side het ook niet meer doen. Waardoor de api in de server geen coordinaten krijgt en waardoor die het ook niet meer doet. De gebruiker merkt hier niks van. Wanneer javascript uit staat moet de gebruiker handmatig zijn/haar locatie invullen. 
+
+<img src="./images/without_api.png" width="375px" alt="zonder api">
+
 ## ES6
 Ik gebruik een aantal features van ES6. Ik gebruik de arrow function om mijn functies op te schrijven. Dit was eerst even wennen maar na een tijdje was het heel makkelijk. Verder maak ik gebruik van let en const. Let gebruik ik voor variabelen die ik later ga veranderen en const bij variabelen die ik niet wil en mag veranderen.
